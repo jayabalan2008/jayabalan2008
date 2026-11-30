@@ -18,8 +18,7 @@ I enjoy turning ideas into useful software and learning by building. My GitHub f
 - 📒 **[Sri Angalaamman Accounts Android](https://github.com/jayabalan2008/sri-angalaamman-accounts-android)** — Android app source for daily business accounts.
 - 🎓 **[Student Attendance System JDBC](https://github.com/jayabalan2008/Student-Attendance-System-jdbc)** — Student attendance management project using Java and JDBC.
 - 💰 **[SRK Finance Management](https://github.com/jayabalan2008/SRK_Finance_Management)** — Finance management project.
-- 🧩 **[Java Weekly Practice Problems](https://github.com/jayabalan2008/Java-Weekly-Practice-Problems)** — Java exercises and solutions to keep learning through practice.
-- ❌⭕ **[TicTacToeApp](https://github.com/jayabalan2008/TicTacToeApp)** — A Java Tic-Tac-Toe app.
+- 🧩 **[LocalIsuue Problems Report](https://github.com/jayabalan2008/localissue)** — LocalIssue reporting and give solutions for your surroundings.
 
 ## 🛠️ Technologies
 
