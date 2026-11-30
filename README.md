@@ -2,7 +2,7 @@
 
 # Hi, I'm Jayabalan 👋
 
-### Java developer | Student | Building practical applications
+### Web developer | Student | Building practical applications
 
 I enjoy turning ideas into useful software and learning by building. My GitHub features Java practice, Android work, and projects for everyday needs.
 
